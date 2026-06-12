@@ -1,0 +1,22 @@
+[
+  {
+    "Hallucination Type": "Fabricated",
+    "Total Inputs": 10,
+    "Overall Type Percentage": 0.0
+  },
+  {
+    "Hallucination Type": "Factual",
+    "Total Inputs": 10,
+    "Overall Type Percentage": 18.0
+  },
+  {
+    "Hallucination Type": "Logical",
+    "Total Inputs": 10,
+    "Overall Type Percentage": 31.6
+  },
+  {
+    "Hallucination Type": "Contextual",
+    "Total Inputs": 10,
+    "Overall Type Percentage": 24.7
+  }
+]

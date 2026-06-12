@@ -1,0 +1,1 @@
+Artificial Intelligence (AI) refers to the development of computer systems that can perform tasks that typically require human intelligence, such as learning, problem-solving, and decision-making. AI involves a range of techniques, including machine learning, deep learning, and natural language processing.

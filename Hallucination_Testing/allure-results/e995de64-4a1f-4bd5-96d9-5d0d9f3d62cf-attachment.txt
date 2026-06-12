@@ -1,0 +1,1 @@
+Cloud computing is a model of delivering computing services over the internet, where resources such as servers, storage, databases, software, and applications are provided as a service to users on-demand, rather than having to manage and maintain physical hardware and software.

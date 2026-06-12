@@ -1,0 +1,1 @@
+Python is a high-level, interpreted programming language that is widely used for various purposes such as web development, scientific computing, data analysis, and artificial intelligence.
